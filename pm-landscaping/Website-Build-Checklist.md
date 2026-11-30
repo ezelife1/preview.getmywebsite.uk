@@ -1,0 +1,11 @@
+# P.M. Landscaping & Driveways — Elm checklist
+- [x] Elm layout with two distinct overlapping intro photos and the supplied round logo.
+- [x] 11 pages including six services, project gallery, coverage, contact and privacy.
+- [x] Call and WhatsApp links match 07487 705147; email matches the business profile.
+- [x] Fixed header and overlapping badge verified in desktop and mobile CSS.
+- [x] Floating contact buttons show only after the hero; scroll logic tested in both directions.
+- [x] WhatsApp quote form preselects a service and prepares the correct draft.
+- [x] 1200 × 630 business-specific social image wired into Open Graph and Twitter/X.
+- [x] Local page and asset links checked.
+- [ ] Confirm the service area, domain and live WhatsApp availability before launch.
+- [ ] Check the rendered layout on the intended host; verification here used HTML, CSS and JavaScript checks.
