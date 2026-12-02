@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/mansfield-landscaping-and-garden-pros/sitemap.xml
