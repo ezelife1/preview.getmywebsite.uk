@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/jfr-roofing-and-property-maintenance-earl-shilton/sitemap.xml
