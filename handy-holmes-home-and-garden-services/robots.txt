@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/handy-holmes-home-and-garden-services/sitemap.xml
