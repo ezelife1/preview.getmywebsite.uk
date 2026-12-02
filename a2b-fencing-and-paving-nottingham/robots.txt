@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/a2b-fencing-and-paving-nottingham/sitemap.xml

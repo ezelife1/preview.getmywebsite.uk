@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/allgood-landscapes-and-fencing-spalding/sitemap.xml
