@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/laws-building-and-landscaping-ashby-de-la-zouch/sitemap.xml

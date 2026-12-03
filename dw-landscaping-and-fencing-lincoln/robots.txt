@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/dw-landscaping-and-fencing-lincoln/sitemap.xml

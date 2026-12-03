@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/stones-landscaping-and-maintenance-shepshed/sitemap.xml

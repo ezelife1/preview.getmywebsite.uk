@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/patio-and-fencing-repairs-grantham/sitemap.xml
