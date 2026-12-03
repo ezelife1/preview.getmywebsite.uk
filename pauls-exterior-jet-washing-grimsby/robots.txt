@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/pauls-exterior-jet-washing-grimsby/sitemap.xml

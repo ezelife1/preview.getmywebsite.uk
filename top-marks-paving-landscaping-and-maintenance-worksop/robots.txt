@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/top-marks-paving-landscaping-and-maintenance-worksop/sitemap.xml

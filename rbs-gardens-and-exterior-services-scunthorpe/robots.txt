@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/rbs-gardens-and-exterior-services-scunthorpe/sitemap.xml
