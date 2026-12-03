@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/ht-driveways-and-landscaping-ilkeston/sitemap.xml
