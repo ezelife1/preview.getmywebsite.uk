@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/j-ellison-landscapes-loughborough/sitemap.xml
