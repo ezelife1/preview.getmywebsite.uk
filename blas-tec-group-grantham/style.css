@@ -512,3 +512,7 @@ body{background:#fcfbf8}
 .service-copy-block p{font-size:17px;line-height:1.7;color:#4d4840}
 .form-note{font-size:13px;color:#d8cfbf;margin:4px 0 0}
 @media(max-width:760px){.hero-mask{background:linear-gradient(90deg,#121110e8,#12111099)}.home-hero .hero-bg{object-position:center 60%}}
+
+/* See our work videos: show the portrait reels at their own 3:4 ratio. */
+.video-pair video{aspect-ratio:3/4;object-fit:cover}
+.project-films .kicker{color:var(--gold2)}
