@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/lk-fencing-and-landscaping-leeds/sitemap.xml

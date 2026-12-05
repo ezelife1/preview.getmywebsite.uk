@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/jon-blackwell-landscaping-plymouth/sitemap.xml
