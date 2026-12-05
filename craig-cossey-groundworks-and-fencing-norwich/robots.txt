@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/craig-cossey-groundworks-and-fencing-norwich/sitemap.xml
