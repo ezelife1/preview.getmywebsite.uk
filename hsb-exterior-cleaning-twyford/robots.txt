@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/hsb-exterior-cleaning-twyford/sitemap.xml
