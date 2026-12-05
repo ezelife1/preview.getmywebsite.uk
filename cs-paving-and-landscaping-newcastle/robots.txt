@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/cs-paving-and-landscaping-newcastle/sitemap.xml
