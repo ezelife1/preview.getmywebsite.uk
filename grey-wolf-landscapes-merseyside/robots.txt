@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/grey-wolf-landscapes-merseyside/sitemap.xml
