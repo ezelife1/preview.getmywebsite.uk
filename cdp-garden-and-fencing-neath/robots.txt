@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/cdp-garden-and-fencing-neath/sitemap.xml
