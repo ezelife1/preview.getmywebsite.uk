@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mandltreeandgardenservices.co.uk/sitemap.xml
