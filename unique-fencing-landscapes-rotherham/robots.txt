@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/unique-fencing-landscapes-rotherham/sitemap.xml
