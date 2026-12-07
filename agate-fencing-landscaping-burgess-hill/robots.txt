@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/agate-fencing-landscaping-burgess-hill/sitemap.xml
