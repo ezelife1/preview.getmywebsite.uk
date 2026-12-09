@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/djh-property-maintenance-market-harborough/sitemap.xml
