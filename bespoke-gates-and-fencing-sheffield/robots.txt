@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/bespoke-gates-and-fencing-sheffield/sitemap.xml
