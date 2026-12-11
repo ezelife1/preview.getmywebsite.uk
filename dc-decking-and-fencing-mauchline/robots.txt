@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/dc-decking-and-fencing-mauchline/sitemap.xml
