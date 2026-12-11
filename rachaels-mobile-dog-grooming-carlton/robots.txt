@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/rachaels-mobile-dog-grooming-carlton/sitemap.xml

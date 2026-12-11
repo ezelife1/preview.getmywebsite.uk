@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/prestige-electrical-and-plumbing-lincoln/sitemap.xml

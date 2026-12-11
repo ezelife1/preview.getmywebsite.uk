@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/jl-mobile-car-valeting-leicester/sitemap.xml
