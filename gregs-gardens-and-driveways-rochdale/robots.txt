@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/gregs-gardens-and-driveways-rochdale/sitemap.xml

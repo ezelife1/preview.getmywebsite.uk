@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/gr-valeting-and-detailing-plymouth/sitemap.xml

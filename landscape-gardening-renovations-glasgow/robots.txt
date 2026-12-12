@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/landscape-gardening-renovations-glasgow/sitemap.xml
