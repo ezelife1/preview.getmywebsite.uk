@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/rubbish-removers-rr-waste-removal-stanley/sitemap.xml
