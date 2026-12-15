@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/ma-real-cleaning-property-maintenance-ayrshire/sitemap.xml
