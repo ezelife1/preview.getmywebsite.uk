@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/prestige-female-painter-and-decorator-selston/sitemap.xml

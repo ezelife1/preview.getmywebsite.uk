@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/greenburn-garden-services-bucksburn-aberdeen/sitemap.xml

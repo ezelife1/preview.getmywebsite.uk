@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/pauls-plastering-and-home-maintenance-scunthorpe/sitemap.xml
