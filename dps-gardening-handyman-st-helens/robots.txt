@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/dps-gardening-handyman-st-helens/sitemap.xml
