@@ -500,7 +500,7 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
 .text-link,.email-link{color:#7c5d24}
 .trust-row span,.gallery figcaption{border-color:#b99752}
 .dark{background:linear-gradient(135deg,#111111,#221d14)}
-.projects .gallery{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.projects .gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
 
 /* Elm Lite single-page enhancements (preserves Elm foundation) */
 .lite-services{background:var(--soft);padding:92px 24px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -525,4 +525,30 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
   .lite-services,.lite-reviews,.lite-areas{padding:64px 18px}
   .service-card,.review-card{padding:22px}
   .hero-actions{flex-wrap:wrap}
+}
+
+/* About photo: compact 4:3 like classic Elm split sections; portrait photos never tower beside the copy */
+.intro .about-photo{margin:0;border-radius:24px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.14);width:100%;max-width:620px;justify-self:end}
+.intro .about-photo img{display:block;width:100%;height:auto;aspect-ratio:4/3;max-height:420px;object-fit:cover;object-position:center}
+@media(max-width:900px){.intro .about-photo{max-width:none;justify-self:stretch}.intro .about-photo img{max-height:380px}}
+
+/* Gallery: consistent 4:3 tiles so no portrait photo blows up the grid */
+.projects .gallery img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:center}
+
+/* Gallery tiles: classic Elm 2-column grid; a lone photo stays one tile wide instead of stretching full width */
+.projects .gallery:has(> figure:only-child){grid-template-columns:minmax(0,620px);justify-content:start}
+.projects .gallery img{max-height:480px}
+@media(max-width:540px){.projects .gallery:has(> figure:only-child){grid-template-columns:1fr}}
+
+/* Floating contact buttons: site palette, bottom-right on desktop, neat on mobile */
+.floating{left:auto;right:24px;bottom:22px;transform:translateY(140px);width:auto;gap:10px}
+.floating.show{transform:translateY(0)}
+.floating a{min-width:118px;text-align:center;border:1px solid transparent}
+.floating a:first-child,.floating a.primary{background:var(--gold);color:#0b0b0b;border-color:var(--gold)}
+.floating a:last-child,.floating a.whatsapp{background:#111;color:#fff;border-color:var(--gold)}
+.floating a:first-child:hover{background:var(--gold2)}
+.floating a:last-child:hover{background:#1f1f1f}
+@media(max-width:760px){
+  .floating{left:auto;right:12px;bottom:12px;width:auto;gap:8px}
+  .floating a{flex:0 0 auto;min-width:104px;padding:12px 16px;font-size:14px}
 }
