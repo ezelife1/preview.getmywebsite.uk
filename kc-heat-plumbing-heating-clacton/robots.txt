@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/kc-heat-plumbing-heating-clacton/sitemap.xml

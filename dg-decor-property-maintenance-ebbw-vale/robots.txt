@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/dg-decor-property-maintenance-ebbw-vale/sitemap.xml
