@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/sleek-fit-carpentry-wellingborough/sitemap.xml

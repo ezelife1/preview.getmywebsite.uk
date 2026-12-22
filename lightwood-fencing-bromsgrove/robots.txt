@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/lightwood-fencing-bromsgrove/sitemap.xml

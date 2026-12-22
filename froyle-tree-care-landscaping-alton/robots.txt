@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/froyle-tree-care-landscaping-alton/sitemap.xml
