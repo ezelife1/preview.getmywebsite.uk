@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/js-murray-fencing-castle-douglas/sitemap.xml

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/see-the-difference-cleaning-wallington/sitemap.xml
