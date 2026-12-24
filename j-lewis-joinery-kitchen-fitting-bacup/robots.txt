@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/j-lewis-joinery-kitchen-fitting-bacup/sitemap.xml
