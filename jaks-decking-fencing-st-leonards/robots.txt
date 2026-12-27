@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/jaks-decking-fencing-st-leonards/sitemap.xml

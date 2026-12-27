@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/driveways-lanarkshire-airdrie/sitemap.xml

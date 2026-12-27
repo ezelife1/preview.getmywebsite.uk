@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/lcs-driveways-garden-services-daventry/sitemap.xml
