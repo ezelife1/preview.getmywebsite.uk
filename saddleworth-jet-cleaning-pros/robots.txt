@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preview.getmywebsite.uk/saddleworth-jet-cleaning-pros/sitemap.xml
